@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation practise Test Suite" parallel="methods" thread-count="4" verbose="1">
+  <test name="UI Automation Test">
+  <!-- this is an example of how to set parameters in testng.xml, 
+  you can set any parameters you want and read them in your test classes using @Parameters annotation -->
+   <!--
+  <parameter name="browser" value="chrome"/>
+   <parameter name="isRemote" value="false"/>
+   <parameter name="isHeadless" value="true"/>
+   -->
+   <!-- The below is for running via maven sure fire plugin which is given in the pom.xml file , getting the value below-->
+   <parameter name="browser" value="${browser}"/>
+   <parameter name="isRemote" value="${isRemote}"/>
+   <parameter name="isHeadless" value="${isHeadless}"/>
+    <classes>
+       <class name="com.ui.test.LoginTest3"/>
+    </classes>
+  </test>
+
+ 
+</suite>

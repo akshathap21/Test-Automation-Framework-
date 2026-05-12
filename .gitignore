@@ -1,1 +1,4 @@
 /target/
+/logs/
+/screenshots/
+/test-output/
